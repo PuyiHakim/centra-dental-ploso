@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6F4F3"/>
+      <stop offset="100%" stop-color="#F4FBF9"/>
+    </linearGradient>
+    <linearGradient id="chairGrad" x1="250" y1="260" x2="560" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D7377"/>
+      <stop offset="100%" stop-color="#14919B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="620" rx="28" fill="url(#bgGrad)"/>
+  <!-- Window & Daylight -->
+  <rect x="64" y="54" width="260" height="240" rx="18" fill="#FFFFFF" stroke="#CBE7E4" stroke-width="3"/>
+  <line x1="194" y1="54" x2="194" y2="294" stroke="#E2F1EF" stroke-width="3"/>
+  <line x1="64" y1="174" x2="324" y2="174" stroke="#E2F1EF" stroke-width="3"/>
+  <circle cx="130" cy="115" r="24" fill="#FEF3C7"/>
+  <!-- Wall Decor & Cabinet -->
+  <rect x="380" y="76" width="350" height="18" rx="9" fill="#FFFFFF"/>
+  <rect x="440" y="390" width="290" height="145" rx="18" fill="#FFFFFF" stroke="#D5ECEA" stroke-width="2"/>
+  <line x1="585" y1="390" x2="585" y2="535" stroke="#E8F4F3" stroke-width="2"/>
+  <rect x="464" y="416" width="44" height="8" rx="4" fill="#B2DFDB"/>
+  <rect x="608" y="416" width="44" height="8" rx="4" fill="#B2DFDB"/>
+  <!-- Potted Plant -->
+  <rect x="92" y="455" width="58" height="72" rx="12" fill="#D97706" fill-opacity="0.18"/>
+  <path d="M121 455 C121 415 95 390 82 372 C104 378 118 400 121 435 C124 395 144 370 164 360 C154 392 135 415 121 455Z" fill="#0D7377" fill-opacity="0.8"/>
+  <!-- Dental Lamp -->
+  <path d="M510 94 L510 155 L410 198" stroke="#334155" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="395" cy="204" rx="42" ry="18" transform="rotate(-15 395 204)" fill="#FFFFFF" stroke="#0D7377" stroke-width="4"/>
+  <ellipse cx="395" cy="207" rx="22" ry="8" transform="rotate(-15 395 207)" fill="#FEF08A"/>
+  <!-- Light Beam -->
+  <path d="M362 220 L315 340 L455 340 L422 214 Z" fill="#FEF9C3" fill-opacity="0.45"/>
+  <!-- Dental Chair Base -->
+  <rect x="295" y="485" width="160" height="24" rx="12" fill="#CBD5E1"/>
+  <rect x="355" y="425" width="40" height="65" rx="8" fill="#94A3B8"/>
+  <!-- Dental Chair Seat & Backrest -->
+  <path d="M240 365 C240 345 256 332 276 332 L385 332 C412 332 435 316 456 286 L496 226 C508 208 532 204 548 216 C562 227 564 248 552 266 L500 348 C482 376 452 396 418 396 L266 396 C250 396 240 383 240 365Z" fill="url(#chairGrad)"/>
+  <!-- Headrest Cushion -->
+  <rect x="518" y="198" width="48" height="28" rx="12" transform="rotate(32 518 198)" fill="#095256"/>
+  <!-- Armrest -->
+  <rect x="330" y="346" width="96" height="18" rx="9" fill="#0F172A" fill-opacity="0.2"/>
+  <!-- Clean Tooth Icon Badge -->
+  <circle cx="645" cy="145" r="56" fill="#FFFFFF" stroke="#CBE7E4" stroke-width="3"/>
+  <path d="M627 122 C618 122 613 130 613 140 C613 148 616 156 619 164 C621 172 623 184 629 184 C633 184 635 176 638 169 C640 165 642 163 645 163 C648 163 650 165 652 169 C655 176 657 184 661 184 C667 184 669 172 671 164 C674 156 677 148 677 140 C677 130 672 122 663 122 C657 122 652 125 648 128 C646 130 644 130 642 128 C638 125 633 122 627 122Z" fill="#0D7377" fill-opacity="0.14" stroke="#0D7377" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

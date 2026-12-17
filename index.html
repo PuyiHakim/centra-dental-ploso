@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centra Dental Ploso — Klinik Gigi Modern & Terpercaya di Tambaksari, Surabaya</title>
+  <meta name="description" content="Centra Dental Ploso, klinik gigi terpercaya di Jl. Ploso Baru No. 118, Tambaksari, Surabaya. Rating Google 5.0 (1.100+ ulasan). Buka Senin–Sabtu 12.00–21.00 WIB. Booking cepat via WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jl. Ploso Baru No. 118, Tambaksari, Surabaya
+        </span>
+        <span class="topbar-divider">•</span>
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Senin–Sabtu 12.00–21.00 WIB (Minggu Tutup)
+        </span>
+      </div>
+      <div class="topbar-right">
+        <span id="live-status-pill" class="status-pill status-checking">Memeriksa jam buka...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 3C4.5 3 3 5.2 3 8c0 2.3.8 4.4 1.5 6.8.7 2.4 1.2 6.2 2.7 6.2 1.1 0 1.6-2.2 2.4-4.2.5-1.2 1.2-1.8 2.4-1.8s1.9.6 2.4 1.8c.8 2 1.3 4.2 2.4 4.2 1.5 0 2-3.8 2.7-6.2C20.2 12.4 21 10.3 21 8c0-2.8-1.5-5-4-5-1.6 0-3 .8-4 1.8-.6.6-1.4.6-2 0C10 3.8 8.6 3 7 3Z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Centra Dental</span>
+          <span class="brand-sub">Cabang Ploso • Surabaya</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+        <a href="#layanan">Layanan & Biaya</a>
+        <a href="#ulasan">Ulasan 5.0★</a>
+        <a href="#dokter">Tim Dokter</a>
+        <a href="#cabang">Multi-Cabang</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#lokasi">Lokasi & Jadwal</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-primary btn-sm">Buat Janji Temu</a>
+        <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="beranda">
+      <div class="hero-stage">
+        <video class="hero-video scroll-video" data-frame-rate="48" muted playsinline preload="auto" poster="assets/hero-clinic.svg" width="1920" height="1080" aria-hidden="true" tabindex="-1" disablepictureinpicture>
+          <source src="assets/clinic-scroll.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-progress" id="hero-progress" role="progressbar" aria-label="Progres animasi video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="stars-inline" aria-label="5 bintang">★★★★★</span>
+              <span><strong>5.0</strong> (1.100+ Ulasan Google) • Reputasi Tertinggi di Tambaksari</span>
+            </div>
+
+            <h1>Klinik Gigi Modern &amp; Terpercaya di <span>Tambaksari, Surabaya</span></h1>
+
+            <p class="hero-desc">
+              Nikmati perawatan gigi yang nyaman, higienis, dan transparan bersama tim dokter berpengalaman di <strong>Centra Dental Ploso</strong>. Buka hingga malam pukul 21.00 WIB dengan kemudahan reservasi langsung tanpa antre lama.
+            </p>
+
+            <div class="hero-highlights">
+              <div class="highlight-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Buka Senin–Sabtu (12.00–21.00 WIB)</span>
+              </div>
+              <div class="highlight-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Jaringan Multi-Cabang Surabaya</span>
+              </div>
+              <div class="highlight-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Sterilisasi Alat Standar Medis</span>
+              </div>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#booking" class="btn btn-primary btn-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                Konsultasi / Buat Janji Temu
+              </a>
+              <a href="#layanan" class="btn btn-outline btn-lg">Lihat Katalog Layanan</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-stat">
+                <strong>5.0 ★</strong>
+                <span>Rating Google Maps</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-stat">
+                <strong>1.100+</strong>
+                <span>Ulasan Pasien Puas</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-stat">
+                <strong>21.00</strong>
+                <span>Buka Hingga Malam</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="hero-scroll-cue" href="#ulasan"><span class="hero-scroll-line" aria-hidden="true"></span><span>GULIR UNTUK MELANJUTKAN</span></a>
+      </div>
+    </section>
+
+    <!-- 2. Social Proof & Google Reviews -->
+    <section class="section section-alt" id="ulasan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Kepercayaan Pasien</span>
+          <h2>Dipercaya Ribuan Pasien dengan Rating Sempurna 5.0 ★</h2>
+          <p>Reputasi tertinggi di wilayah Tambaksari, Surabaya Timur dengan lebih dari 1.100 ulasan positif di Google Maps.</p>
+        </div>
+
+        <div class="review-summary-banner">
+          <div class="review-score-box">
+            <div class="score-number">5.0</div>
+            <div class="score-details">
+              <div class="score-stars">★★★★★</div>
+              <div class="score-count">Berdasarkan <strong>1.100+ ulasan</strong> di Google Maps</div>
+              <div class="score-place">Centra Dental Ploso • Jl. Ploso Baru No. 118</div>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Centra+Dental+Ploso+Jl.+Ploso+Baru+No.+118+Surabaya" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Lihat Profil Google Maps Resmi
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-top">
+              <div class="reviewer-avatar">AR</div>
+              <div>
+                <h3>Andini Rahmawati</h3>
+                <span class="review-meta">Pasien Scaling &amp; Tambal Gigi • Google Review</span>
+              </div>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p>"Tempatnya bersih banget, wangi, dan nggak bikin tegang. Dokternya sabar menjelaskan kondisi gigi sebelum tindakan. Scaling di sini nyaman dan hampir nggak terasa sakit."</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <div class="reviewer-avatar">BP</div>
+              <div>
+                <h3>Bima Pratama</h3>
+                <span class="review-meta">Pasien Perawatan Behel • Google Review</span>
+              </div>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p>"Sangat terbantu karena buka sampai jam 9 malam, jadi bisa kontrol behel sepulang kerja. Admin WhatsApp-nya juga responsif untuk atur jadwal kedatangan."</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <div class="reviewer-avatar">SN</div>
+              <div>
+                <h3>Siti Nurhaliza</h3>
+                <span class="review-meta">Pasien Keluarga &amp; Anak • Google Review</span>
+              </div>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p>"Lokasi strategis di Jl. Ploso Baru, parkir mudah. Anak saya yang awalnya takut ke dokter gigi jadi berani karena dokternya ramah sekali. Sangat direkomendasikan!"</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Katalog Layanan & Transparansi Biaya -->
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Katalog Perawatan &amp; Estimasi Biaya</span>
+          <h2>Layanan Perawatan Gigi &amp; Estetika Lengkap</h2>
+          <p>Transparansi estimasi biaya sejak awal agar Anda dapat merencanakan perawatan dengan tenang tanpa rasa khawatir.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter kategori layanan">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Semua Layanan</button>
+          <button class="filter-btn" data-filter="dasar" role="tab" aria-selected="false">Perawatan Dasar</button>
+          <button class="filter-btn" data-filter="estetika" role="tab" aria-selected="false">Estetika Gigi</button>
+          <button class="filter-btn" data-filter="ortho" role="tab" aria-selected="false">Orthodonti &amp; Bedah</button>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <article class="service-card" data-category="dasar">
+            <div class="service-head">
+              <span class="service-cat">Perawatan Dasar</span>
+              <span class="service-price">Mulai Rp 150.000</span>
+            </div>
+            <h3>Scaling &amp; Polishing</h3>
+            <p>Pembersihan karang gigi menyeluruh menggunakan alat ultrasonik modern untuk mencegah radang gusi dan bau mulut.</p>
+            <button class="btn-service-book" data-service="Scaling & Polishing">Booking Layanan Ini →</button>
+          </article>
+
+          <article class="service-card" data-category="dasar">
+            <div class="service-head">
+              <span class="service-cat">Perawatan Dasar</span>
+              <span class="service-price">Mulai Rp 200.000</span>
+            </div>
+            <h3>Tambal Gigi Estetis</h3>
+            <p>Penambalan gigi berlubang dengan bahan resin komposit sewarna gigi asli agar tampak natural dan kuat mengunyah.</p>
+            <button class="btn-service-book" data-service="Tambal Gigi Estetis">Booking Layanan Ini →</button>
+          </article>
+
+          <article class="service-card" data-category="estetika">
+            <div class="service-head">
+              <span class="service-cat">Estetika Gigi</span>
+              <span class="service-price">Mulai Rp 1.200.000</span>
+            </div>
+            <h3>Bleaching / Pemutihan Gigi</h3>
+            <p>Perawatan mencerahkan warna gigi beberapa tingkat lebih putih secara aman di bawah pengawasan dokter gigi.</p>
+            <button class="btn-service-book" data-service="Bleaching / Pemutihan Gigi">Booking Layanan Ini →</button>
+          </article>
+
+          <article class="service-card" data-category="ortho">
+            <div class="service-head">
+              <span class="service-cat">Orthodonti</span>
+              <span class="service-price">Mulai Rp 3.500.000</span>
+            </div>
+            <h3>Behel / Kawat Gigi</h3>
+            <p>Merapikan susunan gigi dan gigitan dengan pilihan bracket metal, ceramic, maupun self-ligating dengan cicilan kontrol rutin.</p>
+            <button class="btn-service-book" data-service="Pemasangan Behel / Orthodonti">Booking Layanan Ini →</button>
+          </article>
+
+          <article class="service-card" data-category="ortho">
+            <div class="service-head">
+              <span class="service-cat">Bedah Mulut</span>
+              <span class="service-price">Mulai Rp 250.000</span>
+            </div>
+            <h3>Pencabutan &amp; Gigi Bungsu</h3>
+            <p>Pencabutan gigi dewasa, gigi anak, hingga operasi gigi bungsu impaksi (odontektomi) dengan anestesi yang nyaman.</p>
+            <button class="btn-service-book" data-service="Pencabutan / Odontektomi">Booking Layanan Ini →</button>
+          </article>
+
+          <article class="service-card" data-category="estetika">
+            <div class="service-head">
+              <span class="service-cat">Restorasi &amp; Implan</span>
+              <span class="service-price">Konsultasi &amp; Rencana</span>
+            </div>
+            <h3>Implan, Crown &amp; Veneer</h3>
+            <p>Penggantian gigi hilang permanen dan perbaikan bentuk senyum menggunakan material berkualitas tinggi yang tahan lama.</p>
+            <button class="btn-service-book" data-service="Implan / Crown / Veneer">Booking Layanan Ini →</button>
+          </article>
+
+          <article class="service-card" data-category="dasar">
+            <div class="service-head">
+              <span class="service-cat">Perawatan Dasar</span>
+              <span class="service-price">Mulai Rp 350.000</span>
+            </div>
+            <h3>Perawatan Saluran Akar</h3>
+            <p>Menyelamatkan gigi berlubang dalam agar tidak perlu dicabut dengan perawatan endodontik yang teliti dan steril.</p>
+            <button class="btn-service-book" data-service="Perawatan Saluran Akar">Booking Layanan Ini →</button>
+          </article>
+
+          <article class="service-card" data-category="dasar">
+            <div class="service-head">
+              <span class="service-cat">Gigi Anak</span>
+              <span class="service-price">Mulai Rp 150.000</span>
+            </div>
+            <h3>Perawatan Gigi Anak</h3>
+            <p>Pendekatan ramah anak (child-friendly) untuk tambal gigi susu, topikal fluor, hingga pencabutan tanpa rasa takut.</p>
+            <button class="btn-service-book" data-service="Perawatan Gigi Anak">Booking Layanan Ini →</button>
+          </article>
+        </div>
+
+        <p class="price-disclaimer">
+          *Estimasi biaya dapat bervariasi tergantung tingkat kerumitan kasus setelah pemeriksaan langsung oleh dokter gigi. Tersedia pembayaran QRIS, Kartu Debit/Kredit, Transfer Bank, dan Tunai.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Profil Dokter Gigi & Sertifikasi -->
+    <section class="section section-alt" id="dokter">
+      <div class="container">
+        <div class="doctors-layout">
+          <div class="doctors-visual">
+            <img src="assets/dentist-team-licensed.jpeg" alt="Ilustrasi tim dokter gigi berlisensi STR dan SIP aktif" loading="lazy" />
+            <div class="sip-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Seluruh Dokter Memiliki STR &amp; SIP Aktif</span>
+            </div>
+          </div>
+
+          <div class="doctors-content">
+            <span class="section-tag">Tim Dokter Berpengalaman</span>
+            <h2>Ditangani Langsung oleh Dokter Gigi &amp; Spesialis Terpercaya</h2>
+            <p>Setiap tindakan medis di Centra Dental Ploso dilakukan oleh dokter gigi berlisensi resmi dengan pendekatan komunikatif, teliti, dan mengutamakan kenyamanan pasien.</p>
+
+            <div class="doctor-list">
+              <div class="doctor-item">
+                <div class="doc-role">Dokter Gigi Umum &amp; Estetika</div>
+                <h3>Tim Dokter Gigi Umum (drg.)</h3>
+                <p>Berpengalaman menangani scaling, penambalan estetis, perawatan gigi anak, dan konsultasi kesehatan gigi keluarga.</p>
+                <span class="doc-meta">Shift Praktik: Senin–Sabtu (12.00–21.00 WIB)</span>
+              </div>
+
+              <div class="doctor-item">
+                <div class="doc-role">Spesialis Orthodonti</div>
+                <h3>Tim Dokter Spesialis Behel (drg., Sp.Ort)</h3>
+                <p>Fokus pada perbaikan susunan gigi, pemasangan kawat gigi, dan perawatan koreksi rahang secara terukur.</p>
+                <span class="doc-meta">Jadwal Khusus Perjanjian • Hubungi Admin WA</span>
+              </div>
+
+              <div class="doctor-item">
+                <div class="doc-role">Spesialis Konservasi &amp; Bedah</div>
+                <h3>Tim Dokter Spesialis Konservasi (drg., Sp.KG)</h3>
+                <p>Menangani perawatan saluran akar (endodontik), restorasi kompleks, serta tindakan pencabutan gigi bungsu.</p>
+                <span class="doc-meta">Jadwal Khusus Perjanjian • Hubungi Admin WA</span>
+              </div>
+            </div>
+
+            <a href="#booking" class="btn btn-primary">Konsultasi Jadwal Dokter via WA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Multi-Cabang Surabaya & Direct Booking Form -->
+    <section class="section" id="cabang">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Jaringan Multi-Cabang &amp; Reservasi</span>
+          <h2>Pilih Cabang Terdekat &amp; Buat Janji Temu Cepat</h2>
+          <p>Centra Dental memiliki beberapa cabang di Surabaya. Pilih cabang tujuan Anda di bawah ini untuk melihat detail operasional atau langsung mengirim form pra-reservasi ke WhatsApp.</p>
+        </div>
+
+        <!-- Interactive Multi-Branch Switcher -->
+        <div class="branch-switcher" role="tablist" aria-label="Pilih cabang Centra Dental">
+          <button class="branch-tab active" data-branch="ploso" role="tab" aria-selected="true">
+            <span class="branch-badge-main">Cabang Utama</span>
+            <strong>Centra Dental Ploso</strong>
+            <span>Jl. Ploso Baru No. 118, Tambaksari</span>
+          </button>
+          <button class="branch-tab" data-branch="timur" role="tab" aria-selected="false">
+            <span class="branch-badge-sub">Jaringan Surabaya</span>
+            <strong>Cabang Surabaya Timur</strong>
+            <span>Area Mulyorejo / Kertajaya</span>
+          </button>
+          <button class="branch-tab" data-branch="pusat" role="tab" aria-selected="false">
+            <span class="branch-badge-sub">Jaringan Surabaya</span>
+            <strong>Cabang Surabaya Pusat / Selatan</strong>
+            <span>Terintegrasi Sistem Booking</span>
+          </button>
+        </div>
+
+        <div class="booking-grid" id="booking">
+          <!-- Branch Info Card (dynamically updated by branch switcher) -->
+          <div class="branch-detail-card" id="branch-detail-card">
+            <div class="branch-detail-header">
+              <span class="pill-teal" id="branch-status-label">Cabang Utama • Aktif</span>
+              <h3 id="branch-title">Centra Dental Ploso</h3>
+              <p id="branch-address">Jl. Ploso Baru No. 118, Pacar Kembang, Kec. Tambaksari, Surabaya 60132</p>
+            </div>
+
+            <div class="branch-info-rows">
+              <div class="info-row">
+                <span class="info-label">Nomor WhatsApp</span>
+                <strong id="branch-phone">0852-2388-6161</strong>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Jam Operasional</span>
+                <strong id="branch-hours">Senin–Sabtu 12.00–21.00 WIB • Minggu Tutup</strong>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Reputasi Google</span>
+                <strong id="branch-rating">5.0 ★ (1.100+ Ulasan Pasien)</strong>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Akses Lokasi</span>
+                <strong id="branch-distance">~650 m dari kawasan Pacar Kembang V, Tambaksari</strong>
+              </div>
+            </div>
+
+            <div class="branch-direct-actions">
+              <a id="branch-wa-direct" href="https://wa.me/6285223886161?text=Halo%20Admin%20Centra%20Dental%20Ploso%2C%20saya%20ingin%20konsultasi%20dan%20buat%20janji%20temu." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">
+                Chat WhatsApp Cabang Ini Sekarang
+              </a>
+              <a id="branch-maps-direct" href="https://www.google.com/maps/search/?api=1&query=Centra+Dental+Ploso+Jl.+Ploso+Baru+No.+118+Surabaya" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block">
+                Buka Navigasi Google Maps
+              </a>
+            </div>
+          </div>
+
+          <!-- Pre-Reservation Form -->
+          <div class="booking-form-card">
+            <h3>Form Pra-Reservasi Online</h3>
+            <p class="form-sub">Isi data singkat di bawah ini, lalu klik tombol kirim untuk langsung terhubung ke WhatsApp admin tanpa perlu mengetik ulang.</p>
+
+            <form id="wa-booking-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-name">Nama Lengkap Pasien</label>
+                  <input type="text" id="input-name" placeholder="Contoh: Budi Santoso" required />
+                </div>
+                <div class="form-group">
+                  <label for="input-phone">No. HP / WhatsApp</label>
+                  <input type="tel" id="input-phone" placeholder="08xx-xxxx-xxxx" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-branch">Pilihan Cabang</label>
+                  <select id="input-branch">
+                    <option value="Centra Dental Ploso (Jl. Ploso Baru No. 118)">Centra Dental Ploso (Utama)</option>
+                    <option value="Centra Dental Surabaya Timur">Cabang Surabaya Timur</option>
+                    <option value="Centra Dental Surabaya Pusat/Selatan">Cabang Surabaya Pusat / Selatan</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="input-service">Layanan yang Dibutuhkan</label>
+                  <select id="input-service">
+                    <option value="Konsultasi & Pemeriksaan Umum">Konsultasi &amp; Pemeriksaan Umum</option>
+                    <option value="Scaling & Polishing">Scaling &amp; Pembersihan Karang</option>
+                    <option value="Tambal Gigi Estetis">Tambal Gigi Estetis</option>
+                    <option value="Bleaching / Pemutihan Gigi">Bleaching / Pemutihan Gigi</option>
+                    <option value="Pemasangan Behel / Orthodonti">Behel / Orthodonti</option>
+                    <option value="Pencabutan / Odontektomi">Pencabutan / Gigi Bungsu</option>
+                    <option value="Perawatan Saluran Akar">Perawatan Saluran Akar</option>
+                    <option value="Perawatan Gigi Anak">Perawatan Gigi Anak</option>
+                    <option value="Implan / Crown / Veneer">Implan / Crown / Veneer</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-date">Rencana Hari / Tanggal</label>
+                  <input type="date" id="input-date" required />
+                </div>
+                <div class="form-group">
+                  <label for="input-time">Pilihan Jam Kunjungan (WIB)</label>
+                  <select id="input-time">
+                    <option value="12.00 - 14.00 WIB (Siang)">12.00 – 14.00 WIB (Siang)</option>
+                    <option value="14.00 - 17.00 WIB (Sore)">14.00 – 17.00 WIB (Sore)</option>
+                    <option value="17.00 - 19.00 WIB (Petang)">17.00 – 19.00 WIB (Petang)</option>
+                    <option value="19.00 - 21.00 WIB (Malam)">19.00 – 21.00 WIB (Malam)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="input-notes">Keluhan Singkat (Opsional)</label>
+                <textarea id="input-notes" rows="2" placeholder="Contoh: Gigi geraham kanan ngilu saat minum dingin"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Kirim Janji Temu ke WhatsApp Admin →
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Fasilitas, Alat Medis & Higienitas -->
+    <section class="section section-alt" id="fasilitas">
+      <div class="container">
+        <div class="facilities-grid">
+          <div class="facilities-content">
+            <span class="section-tag">Standar Higienitas &amp; Kenyamanan</span>
+            <h2>Fasilitas Modern dengan Sterilisasi Alat Standar Medis</h2>
+            <p>Kami memahami kekhawatiran pasien terhadap rasa sakit dan kebersihan alat medis. Centra Dental Ploso menerapkan protokol sterilisasi ketat di setiap pergantian pasien.</p>
+
+            <div class="facility-features">
+              <div class="facility-item">
+                <div class="facility-icon">01</div>
+                <div>
+                  <h3>Sterilisator Autoclave Medis</h3>
+                  <p>Seluruh instrumen stainless steel dicuci dan disterilkan dalam kemasan tersegel sebelum digunakan.</p>
+                </div>
+              </div>
+              <div class="facility-item">
+                <div class="facility-icon">02</div>
+                <div>
+                  <h3>Dental Unit Modern &amp; Ergonomis</h3>
+                  <p>Kursi perawatan nyaman dengan pencahayaan presisi dan instrumen minim getaran.</p>
+                </div>
+              </div>
+              <div class="facility-item">
+                <div class="facility-icon">03</div>
+                <div>
+                  <h3>Ruang Tunggu Nyaman &amp; Ramah Keluarga</h3>
+                  <p>Ruangan ber-AC sejuk, bersih, dan tenang untuk pasien dewasa maupun anak-anak.</p>
+                </div>
+              </div>
+              <div class="facility-item">
+                <div class="facility-icon">04</div>
+                <div>
+                  <h3>APD Lengkap &amp; Bahan Sekali Pakai</h3>
+                  <p>Gelas kumur, jarum, sarung tangan, dan masker menggunakan material sekali pakai (disposable).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="facilities-visual">
+            <img src="assets/facilities-sterile.svg" alt="Ruang perawatan steril dan alat medis modern di Centra Dental Ploso" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Jam Praktik, Alamat & Google Maps Embed -->
+    <section class="section" id="lokasi">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Lokasi &amp; Jam Praktik</span>
+          <h2>Kunjungi Centra Dental Ploso di Surabaya Timur</h2>
+          <p>Berlokasi strategis di Jl. Ploso Baru No. 118, Pacar Kembang, Kec. Tambaksari, Surabaya 60132.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="schedule-card">
+            <h3>Jadwal Praktik Mingguan</h3>
+            <ul class="schedule-list" id="schedule-list">
+              <li data-day="1"><span>Senin</span><strong>12.00 – 21.00 WIB</strong></li>
+              <li data-day="2"><span>Selasa</span><strong>12.00 – 21.00 WIB</strong></li>
+              <li data-day="3"><span>Rabu</span><strong>12.00 – 21.00 WIB</strong></li>
+              <li data-day="4"><span>Kamis</span><strong>12.00 – 21.00 WIB</strong></li>
+              <li data-day="5"><span>Jumat</span><strong>12.00 – 21.00 WIB</strong></li>
+              <li data-day="6"><span>Sabtu</span><strong>12.00 – 21.00 WIB</strong></li>
+              <li data-day="0" class="closed"><span>Minggu</span><strong>Tutup</strong></li>
+            </ul>
+
+            <div class="address-box">
+              <h4>Alamat Lengkap</h4>
+              <p>Jl. Ploso Baru No. 118, Pacar Kembang, Kec. Tambaksari, Surabaya 60132</p>
+              <h4>Telepon / WhatsApp</h4>
+              <p><a href="tel:085223886161">0852-2388-6161</a></p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Centra+Dental+Ploso+Jl.+Ploso+Baru+No.+118+Surabaya" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+                Petunjuk Arah (Google Maps)
+              </a>
+            </div>
+          </div>
+
+          <div class="map-embed-card">
+            <iframe
+              title="Peta Lokasi Centra Dental Ploso Surabaya"
+              src="https://maps.google.com/maps?q=Centra%20Dental%20Ploso%20Jl.%20Ploso%20Baru%20No.%20118%20Surabaya&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ (Pertanyaan Populer Pasien) -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-tag">Pertanyaan Populer (FAQ)</span>
+          <h2>Informasi Penting Sebelum Berkunjung</h2>
+          <p>Jawaban cepat atas pertanyaan yang paling sering diajukan pasien sebelum datang ke klinik.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Apakah saya harus membuat janji temu (appointment) sebelum datang?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Sangat disarankan untuk membuat janji temu terlebih dahulu melalui form reservasi atau WhatsApp <strong>0852-2388-6161</strong> agar Anda mendapat prioritas jadwal dokter dan tidak perlu menunggu lama di ruang tunggu, terutama pada jam ramai sore dan malam hari.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Apakah tindakan scaling (pembersihan karang gigi) terasa sakit?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Pada umumnya scaling hanya menimbulkan rasa ngilu ringan dan tidak menyakitkan. Dokter kami menggunakan alat ultrasonik modern dengan pengaturan tekanan yang disesuaikan kondisi gusi Anda, serta tersedia gel anestesi topikal bila diperlukan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Metode pembayaran apa saja yang diterima di Centra Dental Ploso?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Kami menerima pembayaran tunai, QRIS, transfer bank, serta kartu debit/kredit. Untuk pertanyaan terkait klaim asuransi swasta tertentu, silakan konfirmasi kepada admin WhatsApp kami sebelum tindakan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Apakah melayani perawatan gigi untuk anak-anak?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Ya, kami melayani pasien anak-anak dengan pendekatan yang sabar dan ramah anak, mulai dari pemeriksaan rutin, pembersihan plak, penambalan gigi susu, hingga pencabutan gigi susu yang sudah goyang.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Sampai jam berapa Centra Dental Ploso buka?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Centra Dental Ploso buka setiap hari <strong>Senin hingga Sabtu pukul 12.00 – 21.00 WIB</strong>, dan tutup pada hari Minggu. Jam buka hingga malam ini memudahkan pekerja kantor maupun pelajar untuk berobat setelah beraktivitas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 3C4.5 3 3 5.2 3 8c0 2.3.8 4.4 1.5 6.8.7 2.4 1.2 6.2 2.7 6.2 1.1 0 1.6-2.2 2.4-4.2.5-1.2 1.2-1.8 2.4-1.8s1.9.6 2.4 1.8c.8 2 1.3 4.2 2.4 4.2 1.5 0 2-3.8 2.7-6.2C20.2 12.4 21 10.3 21 8c0-2.8-1.5-5-4-5-1.6 0-3 .8-4 1.8-.6.6-1.4.6-2 0C10 3.8 8.6 3 7 3Z"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Centra Dental Ploso</span>
+            <span class="brand-sub">Klinik Gigi Surabaya</span>
+          </div>
+        </div>
+        <p>Klinik perawatan kesehatan &amp; estetika gigi terpercaya di Tambaksari, Surabaya dengan standar sterilisasi tinggi dan rating Google 5.0★ (1.100+ ulasan).</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <a href="#layanan">Layanan &amp; Biaya</a>
+        <a href="#ulasan">Ulasan Pasien</a>
+        <a href="#dokter">Tim Dokter</a>
+        <a href="#cabang">Multi-Cabang</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak &amp; Alamat</h4>
+        <p>Jl. Ploso Baru No. 118, Pacar Kembang, Kec. Tambaksari, Surabaya 60132</p>
+        <p>WhatsApp: <a href="https://wa.me/6285223886161" target="_blank" rel="noopener noreferrer">0852-2388-6161</a></p>
+        <p>Senin–Sabtu: 12.00–21.00 WIB</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Centra Dental Ploso Surabaya. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Sticky CTA -->
+  <a
+    href="https://wa.me/6285223886161?text=Halo%20Admin%20Centra%20Dental%20Ploso%2C%20saya%20ingin%20konsultasi%20dan%20buat%20janji%20temu."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa-btn"
+    aria-label="Konsultasi WhatsApp Centra Dental Ploso"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.141-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.766 1.266 1.641 2.047 1.125 1 2.078 1.313 2.375 1.469.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/>
+    </svg>
+    <span class="floating-wa-label">Chat WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

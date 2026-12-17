@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" rx="24" fill="#EBF7F6"/>
+  <!-- Background Card -->
+  <rect x="40" y="40" width="640" height="460" rx="20" fill="#FFFFFF" stroke="#D1EAE8" stroke-width="2"/>
+  <!-- Doctor 1 (Female) -->
+  <circle cx="245" cy="185" r="52" fill="#0D7377" fill-opacity="0.16"/>
+  <circle cx="245" cy="182" r="36" fill="#FDE2C8"/>
+  <path d="M206 184 C206 150 225 138 245 138 C265 138 284 150 284 184 C284 202 278 218 272 226 L218 226 C212 218 206 202 206 184Z" fill="#0D7377" fill-opacity="0.88"/>
+  <circle cx="245" cy="182" r="30" fill="#FDE2C8"/>
+  <!-- Smile -->
+  <path d="M235 190 Q245 199 255 190" stroke="#9A3412" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="235" cy="178" r="2.8" fill="#1E293B"/>
+  <circle cx="255" cy="178" r="2.8" fill="#1E293B"/>
+  <!-- White Coat 1 -->
+  <path d="M170 370 C170 300 202 252 245 252 C288 252 320 300 320 370 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2.5"/>
+  <path d="M230 254 L245 310 L260 254" fill="#0D7377" fill-opacity="0.15"/>
+  <rect x="262" y="302" width="34" height="18" rx="4" fill="#0D7377"/>
+
+  <!-- Doctor 2 (Male) -->
+  <circle cx="475" cy="175" r="38" fill="#FDE2C8"/>
+  <path d="M437 166 C439 140 455 130 475 130 C495 130 511 140 513 166 C504 156 490 152 475 152 C460 152 446 156 437 166Z" fill="#1E293B"/>
+  <path d="M465 185 Q475 194 485 185" stroke="#9A3412" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="464" cy="173" r="2.8" fill="#1E293B"/>
+  <circle cx="486" cy="173" r="2.8" fill="#1E293B"/>
+  <!-- White Coat 2 -->
+  <path d="M398 370 C398 296 432 246 475 246 C518 246 552 296 552 370 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2.5"/>
+  <path d="M460 248 L475 306 L490 248" fill="#0D7377" fill-opacity="0.18"/>
+  <!-- Stethoscope / Loupe detail -->
+  <path d="M448 252 C448 286 462 300 475 300 C488 300 502 286 502 252" stroke="#0D7377" stroke-width="4" stroke-linecap="round"/>
+  <rect x="492" y="302" width="34" height="18" rx="4" fill="#0D7377"/>
+
+  <!-- Bottom Caption Pill -->
+  <rect x="135" y="406" width="450" height="54" rx="27" fill="#E6F4F3"/>
+  <circle cx="170" cy="433" r="14" fill="#0D7377"/>
+  <path d="M164 433 L168 437 L177 428" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="198" y="438" fill="#095256" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Tim Dokter Gigi Berlisensi STR &amp; SIP Aktif</text>
+</svg>
